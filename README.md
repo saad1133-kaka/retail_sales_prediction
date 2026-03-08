@@ -6,8 +6,6 @@ This project focuses on predicting monthly retail sales using historical transac
 
 The project is designed as a **portfolio-ready, industry-style case study**, demonstrating data cleaning, exploratory analysis, feature engineering, predictive modeling, and business interpretation.
 
----
-
 ## Problem Statement
 
 Retail businesses need accurate sales forecasts to plan inventory, staffing, and marketing strategies. Using historical sales data, this project aims to:
@@ -142,3 +140,18 @@ Aspiring Data Scientist | AI & Machine Learning Enthusiast
 ## Note
 
 This project is built for learning and portfolio demonstration purposes and follows real-world data science practices.
+=======
+This project focuses on predicting retail sales using historical data and machine learning techniques.  
+It covers data cleaning, exploratory data analysis (EDA), feature engineering, model training, and evaluation.
+
+## Tools & Technologies
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+
+## Objective
+To build a regression-based model that can accurately forecast future retail sales and help in business decision-making.
+>>>>>>> 557a865d4d584bd79ee9db85031e7fd3599d2f2f
